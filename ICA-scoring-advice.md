@@ -1,1 +1,3 @@
 Download list presentation for some great tips!
+The presentation was given by a summer student, Dayton Miranda! Aug 31, 2016
+[ICA Scoring Manual](ICArus/docs/ica_scoring_manual.pdf) 
